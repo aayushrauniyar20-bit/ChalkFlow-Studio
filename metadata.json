@@ -1,0 +1,6 @@
+{
+  "name": "ChalkFlow Studio",
+  "description": "Free, offline-first infinite canvas whiteboard with hand-drawn shapes, laser pointer, presentation frames, and dual light/dark chalkboard themes built for YouTube educators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
