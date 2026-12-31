@@ -1,0 +1,14 @@
+appId: studio.chalkflow.desktop
+productName: ChalkFlow Studio
+copyright: Free & Offline Whiteboard
+directories:
+  output: release
+files:
+  - dist/**/*
+  - electron/**/*
+  - public/pwa-512x512.png
+win:
+  target:
+    - portable
+  icon: public/pwa-512x512.png
+  artifactName: "${productName} Portable ${version} ${arch}.${ext}"
